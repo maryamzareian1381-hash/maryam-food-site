@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت غذاها | رستوران مریم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="admin-dashboard.html" class="logo">
+        <span class="logo__icon">🍽️</span>
+        <span>پنل مدیر</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" href="admin-dashboard.html">داشبورد</a>
+        <a class="nav__link" href="admin-foods.html" aria-current="page">غذاها</a>
+        <a class="nav__link" href="admin-orders.html">سفارش‌ها</a>
+        <a class="nav__link" href="admin-users.html">کاربران</a>
+      </nav>
+      <button id="logout-btn" class="btn btn--outline">خروج</button>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <div class="section-intro">
+        <h2>مدیریت غذاها</h2>
+        <p>افزودن، ویرایش و حذف غذاها</p>
+      </div>
+
+      <div class="form-card" style="max-width: 700px; margin: 0 auto 2rem;">
+        <h3 style="margin-bottom: 1rem; color: var(--primary);">افزودن غذای جدید</h3>
+        <form id="food-form" class="page-form">
+          <div class="field">
+            <label for="food-name">نام غذا</label>
+            <input id="food-name" placeholder="نام غذا" required>
+          </div>
+          <div class="field">
+            <label for="food-description">توضیحات</label>
+            <input id="food-description" placeholder="توضیحات">
+          </div>
+          <div class="field">
+            <label for="food-price">قیمت (تومان)</label>
+            <input id="food-price" type="number" placeholder="قیمت" required>
+          </div>
+          <div class="field">
+            <label for="food-image">مسیر تصویر</label>
+            <input id="food-image" placeholder="images/example.jpg">
+          </div>
+          <div class="field">
+            <label for="food-category">شناسه دسته‌بندی</label>
+            <input id="food-category" type="number" placeholder="۱" required>
+          </div>
+          <button type="submit" class="btn btn--primary">ثبت غذا</button>
+        </form>
+        <p id="message" class="form-message"></p>
+      </div>
+
+      <h3 style="text-align: center; margin-bottom: 1rem;">فهرست غذاها</h3>
+      <div id="foods-list" class="admin-list">در حال دریافت...</div>
+    </div>
+  </main>
+
+  <script src="js/admin-foods.js"></script>
+</body>
+</html>

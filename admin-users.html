@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت کاربران | رستوران مریم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="admin-dashboard.html" class="logo">
+        <span class="logo__icon">🍽️</span>
+        <span>پنل مدیر</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" href="admin-dashboard.html">داشبورد</a>
+        <a class="nav__link" href="admin-foods.html">غذاها</a>
+        <a class="nav__link" href="admin-orders.html">سفارش‌ها</a>
+        <a class="nav__link" href="admin-users.html" aria-current="page">کاربران</a>
+      </nav>
+      <button id="logout-btn" class="btn btn--outline">خروج</button>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <div class="section-intro">
+        <h2>کاربران ثبت‌نام‌شده</h2>
+        <p>لیست کاربران با نقش آن‌ها</p>
+      </div>
+      <div id="users-list">در حال دریافت...</div>
+    </div>
+  </main>
+
+  <script src="js/admin-users.js"></script>
+</body>
+</html>

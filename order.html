@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سفارش آنلاین | رستوران مریم</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+    <style>
+        .order-box {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 28px;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 5px 25px #6a1b9a18;
+        }
+
+        .order-box h1 {
+            color: #8e24aa;
+            text-align: center;
+        }
+
+        .order-box .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .order-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .order-form .field {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .order-form .wide {
+            grid-column: 1 / -1;
+        }
+
+        .order-form input,
+        .order-form select,
+        .order-form textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 9px;
+            font: inherit;
+        }
+
+        .order-form button {
+            grid-column: 1 / -1;
+            padding: 13px;
+            border: none;
+            border-radius: 10px;
+            background: #c2185b;
+            color: white;
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .order-form button:hover {
+            background: #8e24aa;
+        }
+
+        #form-result {
+            margin-top: 20px;
+            padding: 12px;
+            border-radius: 10px;
+            line-height: 2;
+            overflow-wrap: anywhere;
+        }
+
+        .success-message {
+            background: #f3e5f5;
+            color: #6a1b9a;
+        }
+
+        .error-message {
+            background: #ffebee;
+            color: #b71c1c;
+        }
+
+        .page-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .page-links a {
+            color: #8e24aa;
+            margin: 0 8px;
+        }
+
+        @media (max-width: 600px) {
+            .order-box {
+                margin: 20px 12px;
+                padding: 18px;
+            }
+
+            .order-form {
+                grid-template-columns: 1fr;
+            }
+
+            .order-form .field,
+            .order-form button {
+                grid-column: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">رستوران مریم</a>
+
+            <nav class="nav" aria-label="منوی اصلی">
+                <a class="nav__link" href="index.html">صفحه اصلی</a>
+                <a class="nav__link" href="order.html">سفارش آنلاین</a>
+                <a class="nav__link" href="track-order.html">پیگیری سفارش</a>
+                <a class="nav__link" href="about.html">درباره ما</a>
+                <a class="nav__link" href="contact.html">تماس با ما</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="order-box">
+                <h1>سفارش آنلاین غذا 🍽️</h1>
+
+                <p class="description">
+                    غذای مورد علاقه‌ات رو انتخاب کن و سفارش خودت رو ثبت کن.
+                </p>
+
+                <form id="order-form" class="order-form">
+                    <div class="field">
+                        <label for="customer-name">نام و نام خانوادگی</label>
+                        <input
+                            id="customer-name"
+                            name="customer-name"
+                            type="text"
+                            placeholder="نام شما"
+                            required
+                        >
+                    </div>
+                    <div class="field">
+                        <label for="customer-phone">شماره موبایل</label>
+                        <input
+                            id="customer-phone"
+                            name="customer-phone"
+                            type="tel"
+                            inputmode="numeric"
+                            placeholder="09123456789"
+                            pattern="09[0-9]{9}"
+                            title="شماره موبایل باید ۱۱ رقم و با 09 شروع شود."
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="food-choice">انتخاب غذا</label>
+                        <select id="food-choice" name="food-choice" required>
+                            <option value="">یک غذا انتخاب کنید</option>
+                            <option value="چلوکباب">چلوکباب</option>
+                            <option value="جوجه‌کباب">جوجه‌کباب</option>
+                            <option value="برگر ویژه">برگر ویژه</option>
+                            <option value="دسر شکلاتی">دسر شکلاتی</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="food-count">تعداد</label>
+                        <input
+                            id="food-count"
+                            name="food-count"
+                            type="number"
+                            min="1"
+                            max="20"
+                            value="1"
+                            required
+                        >
+                    </div>
+
+                    <div class="field wide">
+                        <label for="delivery-address">آدرس تحویل</label>
+                        <textarea
+                            id="delivery-address"
+                            name="delivery-address"
+                            rows="3"
+                            placeholder="آدرس کامل را وارد کنید"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="field wide">
+                        <label for="order-note">توضیحات سفارش (اختیاری)</label>
+                        <textarea
+                            id="order-note"
+                            name="order-note"
+                            rows="2"
+                            placeholder="مثلاً بدون سس"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit">ثبت سفارش</button>
+                </form>
+
+                <p id="form-result" role="status" aria-live="polite"></p>
+
+                <div class="page-links">
+                    <a href="track-order.html">پیگیری سفارش</a>
+                    <a href="index.html">بازگشت به صفحه اصلی</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <strong>رستوران مریم</strong> — طعم اصیل، در فضایی دلنشین
+        </div>
+    </footer>
+
+    
+<script src="js/order.js"></script>
+</body>
+</html>

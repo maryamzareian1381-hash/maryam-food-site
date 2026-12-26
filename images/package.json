@@ -1,0 +1,14 @@
+{
+  "name": "maryam-restaurant",
+  "version": "1.0.0",
+  "description": "Maryam Restaurant Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mssql": "^11.0.1"
+  }
+}

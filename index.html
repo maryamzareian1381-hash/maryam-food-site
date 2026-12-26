@@ -1,0 +1,549 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="رستوران مریم — مدیریت مریم زارعیان | طعم اصیل، در فضایی دلنشین">
+  <title>رستوران مریم | مدیریت مریم زارعیان</title>
+
+  <!-- فونت فارسی Vazirmatn از Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- اتصال به فایل CSS جداگانه -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       هدر ثابت
+       ============================================ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="صفحه اصلی رستوران مریم">
+        <span class="logo__icon" aria-hidden="true">🍽️</span>
+        <span>رستوران مریم</span>
+      </a>
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a class="nav__link" href="#hero">خانه</a>
+        <a class="nav__link" href="#menu">منو</a>
+        <a class="nav__link" href="#about">درباره ما</a>
+        <a class="nav__link" href="#gallery">گالری</a>
+        <a class="nav__link" href="#contact">تماس</a>
+        <a class="nav__link" href="order.html">سفارش آنلاین</a>
+        <a class="nav__link" href="admin-foods.html">مدیریت غذاها</a>
+        <a class="nav__link" href="track-order.html">پیگیری سفارش</a>
+        <a class="nav__link" href="register.html">ثبت‌نام</a>
+        <a class="nav__link" href="login.html">ورود</a>
+
+      </nav>
+      <a href="#contact" class="btn btn--primary" aria-label="رزرو میز">
+        <span aria-hidden="true">📅</span> رزرو میز
+      </a>
+    </div>
+  </header>
+
+  <!-- ============================================
+       بخش Hero
+       ============================================ -->
+  <section class="hero" id="hero">
+    <img
+      class="hero__bg"
+      src="images/miz.jpg"
+      alt="فضای داخلی گرم و دلنشین رستوران"
+      loading="eager"
+    >
+    <div class="container hero__inner">
+      <span class="hero__badge">⭐ تجربه‌ای متفاوت از غذای ایرانی</span>
+      <h1 class="hero__title">به رستوران مریم خوش آمدید</h1>
+      <p class="hero__subtitle">«طعم اصیل، در فضایی دلنشین»</p>
+      <p class="hero__manager">
+        <span aria-hidden="true">👩‍🍳</span>
+        مدیریت: <strong>مریم زارعیان</strong>
+      </p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--ghost">مشاهده منو</a>
+        <a href="#contact" class="btn btn--outline btn--outline-light">رزرو میز</a>
+      </div>
+    </div>
+  </section>
+<!-- ویدئوی سه‌بعدی رستوران مریم -->
+<section class="showcase-video" id="showcase-video">
+
+    <video
+        class="showcase-video__media"
+        id="restaurantVideo"
+        muted
+        playsinline
+        preload="metadata"
+        poster="images/miz.jpg">
+
+        <source src="videos/maryam-3d.mp4" type="video/mp4">
+
+        مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+    </video>
+
+    <div class="showcase-video__overlay">
+        <span class="showcase-video__eyebrow">
+            تجربه‌ای متفاوت از طعم و زیبایی
+        </span>
+
+        <h2>دنیای خوشمزه رستوران مریم</h2>
+
+        <p>طعم اصیل، در فضایی دلنشین</p>
+    </div>
+
+    <div class="showcase-video__hint">
+        با اسکرول، تماشا کنید ↓
+    </div>
+
+</section>
+  <!-- ============================================
+       بخش درباره ما
+       ============================================ -->
+<section class="section" id="about">
+       <section class="section" id="about">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">درباره ما</span>
+        <h2 class="sectiontitle">داستان <span class="sectiontitle--gradient">رستوران مریم</span></h2>
+        <p class="section__desc">جایی که اصالت طعم با مهمان‌نوازی مدرن در هم می‌آمیزد.</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            رستوران مریم از سال ۱۳۹۵ با هدف ارائه طعم اصیل غذاهای ایرانی و بین‌المللی
+            فعالیت خود را آغاز کرده است. ما با استفاده از بهترین مواد اولیه تازه، دستورهای
+            سنتی خانوادگی و فضایی گرم و صمیمی، تجربه‌ای به‌یادماندنی برای شما رقم می‌زنیم.
+          </p>
+          <p>
+            تیم ما متشکل از سرآشپزهای مجرب و کارکنانی مهربان است که همواره در خدمت شما
+            هستند تا لحظاتی خوش را در کنار خانواده و دوستانتان سپری کنید.
+          </p>
+
+          <!-- کارت پیام مدیر -->
+          <div class="manager-card">
+            <div class="manager-card__head">
+              <img
+                class="manager-card__avatar"
+                src="images/me.jpg"
+                alt="پرتره خانم مریم زارعیان، مدیر رستوران"
+                loading="lazy"
+              >
+              <div>
+                <div class="manager-card__name">مریم زارعیان</div>
+                <div class="manager-card__role">مدیر و بنیان‌گذار رستوران مریم</div>
+              </div>
+            </div>
+            <blockquote class="manager-card__quote">
+              «باور من این است که هر وعده غذا، فرصتی برای ساختن یک خاطره‌ی خوش است.
+              تلاش ما این است که با هر بشقاب، لبخندی بر لبان شما بنشانیم.»
+            </blockquote>
+          </div>
+        </div>
+
+        <!-- آمار -->
+        <div class="stats" aria-label="آمار رستوران">
+          <div class="stat">
+            <div class="stat__num">۱۰+</div>
+            <div class="stat__label">سال تجربه</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">۵۰+</div>
+            <div class="stat__label">غذای متنوع</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">۹۸٪</div>
+            <div class="stat__label">رضایت مشتری</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       بخش منوی ویژه
+       ============================================ -->
+  <section class="section section--alt" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">منوی ویژه</span>
+        <h2 class="sectiontitle">منوی <span class="sectiontitle--gradient">ویژه ما</span></h2>
+        <p class="section__desc">انتخابی از محبوب‌ترین غذاهای رستوران، آماده برای شما.</p>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- غذای ۱ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/kebab.jpg"
+              alt="کباب کوبیده به همراه برنج زعفرانی و گوجه کبابی"
+              loading="lazy"
+            >
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">کباب کوبیده</h3>
+              <span class="food-card__price">۲۸۵ هزار</span>
+            </div>
+            <p class="food-card__desc">دو سیخ کباب کوبیده مخصوص به همراه برنج زعفرانی، گوجه کبابی و سماق.</p>
+          </div>
+        </article>
+
+        <!-- غذای ۲ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/chiken-kebab.jpg"
+              alt="جوجه کباب زعفرانی با سالاد و برنج"
+              loading="lazy"
+            >
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">جوجه کباب زعفرانی</h3>
+              <span class="food-card__price">۳۲۰ هزار</span>
+            </div>
+            <p class="food-card__desc">جوجه کباب زعفرانی مخصوص با کره‌ی آب‌شده، برنج ایرانی و سالاد فصل.</p>
+          </div>
+        </article>
+
+        <!-- غذای ۳ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/pizza.jpg"
+              alt="پیتزا مارگاریتا با پنیر موزارلا و ریحان تازه"
+              loading="lazy"
+            >
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">پیتزا مارگاریتا</h3>
+              <span class="food-card__price">۲۴۰ هزار</span>
+            </div>
+            <p class="food-card__desc">پیتزا با خمیر تازه، سس گوجه، پنیر موزارلا و ریحان تازه ایتالیایی.</p>
+          </div>
+        </article>
+        <!-- غذای ۴ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/sizzar.jpg"
+              alt="سالاد سزار تازه با مرغ گریل و نان تست"
+              loading="lazy"
+            >
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">سالاد سزار</h3>
+              <span class="food-card__price">۱۸۰ هزار</span>
+            </div>
+            <p class="food-card__desc">سالاد سزار با مرغ گریل، پارمزان، کروتون و سس مخصوص.</p>
+          </div>
+        </article>
+
+        <!-- غذای ۵ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/brger.jpg"
+              alt="برگر ویژه رستوران با سیب‌زمینی سرخ‌شده"
+              loading="lazy"
+            >
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">برگر ویژه رستوران</h3>
+              <span class="food-card__price">۲۶۰ هزار</span>
+            </div>
+            <p class="food-card__desc">برگر گوشت ۲۰۰ گرمی با پنیر چدار، سس مخصوص و سیب‌زمینی سرخ‌شده.</p>
+          </div>
+        </article>
+
+        <!-- غذای ۶ -->
+        <article class="food-card">
+          <div class="food-card__img-wrap">
+            <img
+              class="food-card__img"
+              src="images/chocolate.jpg"
+              alt="دسر شکلاتی با سس توت‌فرنگی"
+              loading="lazy"
+            >
+<p id="menu-loading">در حال دریافت منو...</p>
+          </div>
+          <div class="food-card__body">
+            <div class="food-card__head">
+              <h3 class="food-card__title">دسر شکلاتی ویژه</h3>
+              <span class="food-card__price">۱۴۵ هزار</span>
+            </div>
+            <p class="food-card__desc">کیک شکلاتی گرم با سس شکلات بلژیکی و بستنی وانیلی.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       گالری تصاویر
+       ============================================ -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">گالری</span>
+        <h2 class="sectiontitle">نگاهی به <span class="sectiontitle--gradient">فضای رستوران</span></h2>
+        <p class="section__desc">لحظاتی از فضای گرم و دلنشین رستوران مریم.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery__item">
+          <img
+            src="images/restourant-bg.jpg"
+            alt="فضای داخلی رستوران با میزهای چیده‌شده"
+            loading="lazy"
+          >
+        </figure>
+        <figure class="gallery__item">
+          <img
+            src="images/miz.jpg"
+            alt="بشقاب غذای تزئین‌شده با سبزیجات تازه"
+            loading="lazy"
+          >
+        </figure>
+        <figure class="gallery__item">
+          <img
+            src="images/tazin.jpg"
+            alt="غذای خوش‌طعم با تزئین حرفه‌ای"
+            loading="lazy"
+          >
+        </figure>
+        <figure class="gallery__item">
+          <img
+            src="images/mm.jpg"
+            alt="میز غذای آماده‌شده برای مهمانان"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </div>
+  </section>
+  <!-- ============================================
+       نظرات مشتریان
+       ============================================ -->
+  <section class="section section--alt" id="testimonials">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">نظرات مشتریان</span>
+        <h2 class="sectiontitle">مشتریان ما <span class="sectiontitle--gradient">چه می‌گویند؟</span></h2>
+      </div>
+
+      <div class="testi-grid">
+        <article class="testi">
+          <div class="testi__stars" aria-label="امتیاز ۵ از ۵">★★★★★</div>
+          <p class="testi__text">
+            «غذاها فوق‌العاده خوشمزه بودن و برخورد پرسنل هم عالی بود. قطعاً دوباره میام.»
+          </p>
+          <div class="testi__author">
+            <img
+              class="testi__avatar"
+              src="images/sara.jpg"
+              alt="عکس سارا محمدی"
+              loading="lazy"
+            >
+            <div>
+              <div class="testi__name">سارا محمدی</div>
+              <div class="testi__role">مشتری وفادار</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi">
+          <div class="testi__stars" aria-label="امتیاز ۵ از ۵">★★★★★</div>
+          <p class="testi__text">
+            «فضای رستوران خیلی دلنشین و آرومه. کیفیت غذا در حد رستوران‌های پنج‌ستاره بود.»
+          </p>
+          <div class="testi__author">
+            <img
+              class="testi__avatar"
+              src="images/ali.jpg"
+              alt="عکس علی رضایی"
+              loading="lazy"
+            >
+            <div>
+              <div class="testi__name">علی رضایی</div>
+              <div class="testi__role">مشتری</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi">
+          <div class="testi__stars" aria-label="امتیاز ۵ از ۵">★★★★★</div>
+          <p class="testi__text">
+            «مدیریت خانم زارعیان واقعاً به جزئیات اهمیت می‌دهند. تجربه‌ی فوق‌العاده‌ای بود.»
+          </p>
+          <div class="testi__author">
+            <img
+              class="testi__avatar"
+              src="images/negar.jpg"
+              alt="عکس نگار کریمی"
+              loading="lazy"
+            >
+            <div>
+              <div class="testi__name">نگار کریمی</div>
+              <div class="testi__role">مشتری</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       فرم رزرو + اطلاعات تماس
+       ============================================ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__eyebrow">رزرو و تماس</span>
+        <h2 class="sectiontitle">میز خود را <span class="sectiontitle--gradient">رزرو کنید</span></h2>
+        <p class="section__desc">برای رزرو میز، فرم زیر را تکمیل کنید یا با ما تماس بگیرید.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- فرم رزرو -->
+        <form class="reservation" aria-label="فرم رزرو میز" novalidate>
+          <h3>فرم رزرو میز</h3>
+          <div class="form-grid">
+            <div class="form-field form-full">
+              <label for="name">نام و نام خانوادگی</label>
+              <input id="name" name="name" type="text" placeholder="مثلاً: مریم زارعیان" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">شماره تماس</label>
+              <input id="phone" name="phone" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required>
+            </div>
+            <div class="form-field">
+              <label for="guests">تعداد نفرات</label>
+              <select id="guests" name="guests">
+                <option>۲ نفر</option>
+                <option>۳ نفر</option>
+                <option>۴ نفر</option>
+                <option>۵ نفر</option>
+                <option>بیشتر</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="date">تاریخ</label>
+              <input id="date" name="date" type="date" required>
+            </div>
+            <div class="form-field">
+              <label for="time">ساعت</label>
+              <input id="time" name="time" type="time" required>
+            </div>
+            <div class="form-full">
+              <button type="submit" class="btn btn--primary btn--block">
+                ثبت درخواست رزرو
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- اطلاعات تماس -->
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="info-card__icon" aria-hidden="true">📍</div>
+            <div>
+              <div class="info-card__title">آدرس</div>
+              <div class="info-card__value">جهرم، فرهنگ شهر، پلاک ۱۲۳۴</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon" aria-hidden="true">📞</div>
+            <div>
+              <div class="info-card__title">تلفن تماس</div>
+              <div class="info-card__value">071-54234565</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon" aria-hidden="true">🕐</div>
+            <div>
+              <div class="info-card__title">ساعات کاری</div>
+              <div class="info-card__value">همه‌روزه ۱۲:۰۰ تا ۲۳:۰۰</div>
+            </div>
+          </div>
+
+          <div class="social" aria-label="شبکه‌های اجتماعی">
+            <a class="social__link" href="#" aria-label="اینستاگرام رستوران مریم">
+              <span aria-hidden="true">📷</span>
+            </a>
+            <a class="social__link" href="#" aria-label="تلگرام رستوران مریم">
+              <span aria-hidden="true">✈️</span>
+            </a>
+            <a class="social__link" href="#" aria-label="واتساپ رستوران مریم">
+              <span aria-hidden="true">💬</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       فوتر
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="logo">
+            <span class="logo__icon" aria-hidden="true">🍽️</span>
+            <span>رستوران مریم</span>
+          </div>
+          <p>طعم اصیل، در فضایی دلنشین. تجربه‌ای به‌یادماندنی در کنار خانواده و دوستان.</p>
+        </div>
+
+        <div>
+          <div class="footer__title">لینک‌های سریع</div>
+          <ul class="footer__list">
+            <li><a href="#hero">خانه</a></li>
+            <li><a href="#menu">منو</a></li>
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#gallery">گالری</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__title">خدمات</div>
+          <ul class="footer__list">
+            <li><a href="#contact">رزرو میز</a></li>
+            <li><a href="#">سفارش آنلاین</a></li>
+            <li><a href="#">جشن‌ها و مراسم</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__title">تماس با ما</div>
+          <ul class="footer__list">
+            <li>📍 جهرم ،فرهنگ شهر، پلاک ۱۲۳۴</li>
+            <li>📞 071-54234565</li>
+            <li>✉️ info@restooran-maryam.ir</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        © ۲۰۲۵ رستوران مریم — مدیریت <strong>مریم زارعیان</strong>
+      </div>
+    </div>
+  </footer>
+<script src="js/main.js"></script>
+</body>
+</html>

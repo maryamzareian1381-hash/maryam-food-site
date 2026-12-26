@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود مدیر | رستوران مریم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">🍽️ رستوران مریم</div>
+      <h1>ورود مدیر</h1>
+      <p class="auth-desc">برای مدیریت رستوران وارد شوید.</p>
+
+      <form id="admin-login-form" class="page-form">
+        <div class="field">
+          <label for="username">نام کاربری</label>
+          <input id="username" type="text" required>
+        </div>
+        <div class="field">
+          <label for="password">رمز عبور</label>
+          <input id="password" type="password" required>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">ورود</button>
+      </form>
+
+      <p id="login-message" class="form-message"></p>
+      <p class="auth-footer"><a href="index.html">بازگشت به سایت</a></p>
+    </div>
+  </main>
+  <script src="js/admin-login.js"></script>
+</body>
+</html>

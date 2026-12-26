@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد مدیر | رستوران مریم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="admin-dashboard.html" class="logo">
+        <span class="logo__icon">🍽️</span>
+        <span>پنل مدیر</span>
+      </a>
+      <nav class="nav">
+        <a class="nav__link" href="admin-dashboard.html">داشبورد</a>
+        <a class="nav__link" href="admin-foods.html">غذاها</a>
+        <a class="nav__link" href="admin-orders.html">سفارش‌ها</a>
+        <a class="nav__link" href="admin-users.html">کاربران</a>
+      </nav>
+      <button id="logout-btn" class="btn btn--outline">خروج</button>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <div class="section-intro">
+        <h2>داشبورد مدیریت</h2>
+        <p>خلاصه وضعیت رستوران</p>
+      </div>
+
+      <div class="values-grid">
+        <article class="value-card">
+          <span>🍔</span>
+          <h3 id="stat-foods">۰</h3>
+          <p>تعداد غذاها</p>
+        </article>
+        <article class="value-card">
+          <span>🧾</span>
+          <h3 id="stat-orders">۰</h3>
+          <p>سفارش‌های امروز</p>
+        </article>
+        <article class="value-card">
+          <span>👥</span>
+          <h3 id="stat-users">۰</h3>
+          <p>کاربران ثبت‌نام‌شده</p>
+        </article>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="admin-foods.html" class="btn btn--primary">مدیریت غذاها</a>
+        <a href="admin-orders.html" class="btn btn--outline">مدیریت سفارش‌ها</a>
+      </div>
+    </div>
+  </main>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

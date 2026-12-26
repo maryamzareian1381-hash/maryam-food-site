@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حساب کاربری | رستوران مریم</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background: linear-gradient(135deg, #fce4ec, #ede7f6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .welcome-box {
+            background: white;
+            width: 340px;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px #0002;
+            text-align: center;
+        }
+        h2 { color: #8e24aa; }
+        button {
+            padding: 12px 25px;
+            background: #c2185b;
+            color: white;
+            border: 0;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        #message { color: #c2185b; }
+    </style>
+</head>
+<body>
+
+    <div class="welcome-box">
+        <h2>رستوران مریم</h2>
+        <p id="welcomeMessage">در حال بررسی ورود شما...</p>
+        <button id="logoutButton" style="display:none;">خروج از حساب</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        async function checkLogin() {
+            try {
+                const response = await fetch('/api/auth/me');
+                const result = await response.json();
+
+                if (response.ok && result.loggedIn) {
+                    document.getElementById('welcomeMessage').textContent =
+                        'خوش آمدید ' + result.user.fullName + ' عزیز';
+
+                    document.getElementById('logoutButton').style.display = 'inline-block';
+                } else {
+                    window.location.href = 'login.html';
+                }
+            } catch (error) {
+                document.getElementById('welcomeMessage').textContent =
+                    'ارتباط با سرور برقرار نشد.';
+            }
+        }
+
+        document.getElementById('logoutButton').addEventListener('click', async function() {
+            const response = await fetch('/api/auth/logout', {
+                method: 'POST'
+            });
+
+            if (response.ok) {
+                window.location.href = 'login.html';
+            }
+        });
+
+        checkLogin();
+    </script>
+
+</body>
+</html>

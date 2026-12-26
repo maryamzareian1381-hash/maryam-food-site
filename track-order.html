@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پیگیری سفارش | رستوران مریم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root { --pink:#e83e8c; --purple:#7c3aed; --deep:#48205f; --soft:#fff4fa; --ink:#33263b; --muted:#817487; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Vazirmatn",sans-serif; background:#fffafd; color:var(--ink); }
+    a { text-decoration:none; }
+    .track-wrap { min-height:70vh; padding:58px 18px 76px; background:radial-gradient(circle at 15% 10%,#f8e8ff 0,transparent 30%),radial-gradient(circle at 90% 25%,#ffe4f0 0,transparent 27%),#fffafd; }
+    .track-container { width:min(100%,1000px); margin:auto; }
+    .track-hero { text-align:center; max-width:680px; margin:0 auto 34px; }
+    .track-eyebrow { display:inline-flex; padding:8px 15px; border-radius:99px; color:#8c287d; background:#f8e9ff; font-size:13px; font-weight:700; }
+    .track-hero h1 { margin:17px 0 12px; font-size:clamp(28px,5vw,44px); line-height:1.45; color:var(--deep); }
+    .track-hero h1 span { color:var(--pink); }
+    .track-hero p { margin:0; color:var(--muted); line-height:2; }
+    .track-card { max-width:700px; margin:auto; background:#fff; border:1px solid #f2e4f3; border-radius:25px; padding:clamp(20px,4vw,36px); box-shadow:0 18px 55px #672d7710; }
+    .track-form { display:grid; grid-template-columns:1fr 1fr; gap:17px; }
+    .track-field { display:flex; flex-direction:column; gap:8px; }
+    .track-field.full { grid-column:1/-1; }
+    .track-field label { font-size:14px; font-weight:700; }
+    .track-field input { width:100%; padding:14px 15px; border:1px solid #e9dce9; border-radius:13px; font:inherit; background:#fffaff; outline:none; }
+    .track-field input:focus { border-color:var(--purple); box-shadow:0 0 0 3px #7c3aed17; }
+    .track-submit { grid-column:1/-1; border:0; border-radius:13px; padding:15px 18px; color:white; font:inherit; font-weight:700; cursor:pointer; background:linear-gradient(110deg,var(--pink),var(--purple)); box-shadow:0 9px 22px #a342a82b; }
+    .track-hint { grid-column:1/-1; margin:0; font-size:12px; color:var(--muted); line-height:1.9; }
+    .track-result { display:none; margin:25px auto 0; max-width:700px; background:#fff; border:1px solid #f0dff0; border-radius:22px; padding:25px; }
+    .track-result.show { display:block; }
+    .result-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; border-bottom:1px solid #f2e7f2; padding-bottom:17px; }
+    .result-heading h2 { margin:0; font-size:20px; color:var(--deep); }
+    .demo-badge { background:#fff0d7; color:#8a5a08; padding:7px 11px; border-radius:99px; font-size:12px; font-weight:700; }
+    .result-meta { display:grid; grid-template-columns:1fr 1fr; gap:13px; margin:20px 0; }
+    .meta-box { padding:13px; border-radius:13px; background:#fff8fc; }
+    .meta-box small { display:block; color:var(--muted); margin-bottom:5px; }
+    .meta-box strong { font-size:14px; }
+    .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:25px; }
+    .step { text-align:center; position:relative; color:#a49aa8; font-size:12px; }
+    .step:before { content:""; display:block; width:34px; height:34px; border-radius:50%; margin:0 auto 9px; background:#f0eaf2; border:2px solid #e4d9e7; }
+    .step.done { color:#7c2d92; font-weight:700; }
+    .step.done:before { content:"✓"; color:#fff; line-height:30px; font-size:17px; background:linear-gradient(135deg,var(--pink),var(--purple)); border-color:transparent; }
+    .result-note { margin:19px 0 0; color:var(--muted); font-size:12px; line-height:1.9; }
+    .track-footer { text-align:center; padding:24px 16px; color:var(--muted); font-size:13px; }
+    .track-footer a { color:#8b319b; font-weight:700; margin:0 7px; }
+    @media(max-width:600px) { .track-form,.result-meta { grid-template-columns:1fr; } .track-field.full,.track-submit,.track-hint { grid-column:auto; } .steps { grid-template-columns:repeat(2,1fr); row-gap:20px; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon">✿</span><span>رستوران مریم</span></a>
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a class="nav__link" href="index.html">خانه</a>
+        <a class="nav__link" href="index.html#menu">منوی غذا</a>
+        <a class="nav__link" href="order.html">سفارش آنلاین</a>
+        <a class="nav__link" href="track-order.html" aria-current="page">پیگیری سفارش</a>
+        <a class="nav__link" href="about.html">درباره ما</a>
+        <a class="nav__link" href="contact.html">تماس با ما</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="track-wrap">
+    <div class="track-container">
+      <section class="track-hero">
+        <span class="track-eyebrow">همراهت هستیم تا آخرین لقمه ♡</span>
+        <h1>سفارشت کجاست؟<br><span>با خیال راحت پیگیریش کن</span></h1>
+        <p>شماره سفارش و شماره موبایلی را که هنگام ثبت سفارش وارد کردی بنویس تا وضعیت نمونه سفارش نمایش داده شود.</p>
+      </section>
+
+      <section class="track-card">
+        <form id="tracking-form" class="track-form">
+          <div class="track-field">
+            <label for="order-id">شماره سفارش</label>
+            <input id="order-id" name="order-id" type="text" placeholder="مثلاً MR-1024" required>
+          </div>
+          <div class="track-field">
+            <label for="phone">شماره موبایل</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" pattern="09[0-9]{9}" placeholder="مثلاً 09123456789" required>
+          </div>
+          <button class="track-submit" type="submit">پیگیری سفارش ←</button>
+          <p class="track-hint">این نسخه برای نمایش ظاهر و عملکرد اولیه سایت است. برای نشان دادن وضعیت واقعی سفارش‌ها، اتصال به پایگاه داده و بخش مدیریت سفارش لازم است.</p>
+        </form>
+      </section>
+
+      <section id="tracking-result" class="track-result" aria-live="polite">
+        <div class="result-heading">
+          <h2>وضعیت سفارش شما</h2>
+          <span class="demo-badge">وضعیت نمایشی</span>
+        </div>
+        <div class="result-meta">
+          <div class="meta-box"><small>شماره سفارش</small><strong id="result-id">—</strong></div>
+          <div class="meta-box"><small>وضعیت فعلی</small><strong>در حال آماده‌سازی</strong></div>
+        </div>
+        <div class="steps">
+          <div class="step done">ثبت سفارش</div>
+          <div class="step done">تأیید سفارش</div>
+          <div class="step done">آماده‌سازی</div>
+          <div class="step">تحویل به پیک</div>
+        </div>
+        <p class="result-note">توجه: این نتیجه نمونه است و به سفارش واقعی متصل نیست. شماره سفارش و موبایل فقط برای نمایش همین نمونه در مرورگر استفاده می‌شوند.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="track-footer">
+    <div>رستوران مریم — طعم اصیل، در فضایی دلنشین</div>
+    <p><a href="order.html">سفارش آنلاین</a> · <a href="about.html">درباره ما</a> · <a href="contact.html">تماس با ما</a></p>
+  </footer>
+<script src="js/track-order.js"></script>
+</body>
+</html>

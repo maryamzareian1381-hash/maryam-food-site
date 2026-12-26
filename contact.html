@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="راه‌های ارتباط با رستوران مریم">
+  <title>تماس با ما | رستوران مریم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="صفحه اصلی رستوران مریم"><span class="logo__icon">🍽️</span><span>رستوران مریم</span></a>
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a class="nav__link" href="index.html">خانه</a>
+        <a class="nav__link" href="index.html#menu">منو</a>
+        <a class="nav__link" href="order.html">سفارش آنلاین</a>
+        <a class="nav__link" href="about.html">درباره ما</a>
+        <a class="nav__link" href="contact.html" aria-current="page">تماس با ما</a>
+      </nav>
+      <a href="index.html#contact" class="btn btn--primary">📅 رزرو میز</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-eyebrow">📞 در ارتباطیم</span>
+        <h1>تماس با <span class="gradient-text">رستوران مریم</span></h1>
+        <p>پرسش یا پیشنهادی دارید؟ از راه‌های زیر با ما در ارتباط باشید.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="contact-cards">
+          <article class="contact-card"><span class="contact-icon">📍</span><h2>آدرس</h2><p>جهرم، فرهنگ‌شهر، پلاک ۱۲۳۴</p><small>آدرس درج‌شده در سایت فعلی؛ لطفاً در صورت نیاز تأیید یا اصلاح کنید.</small></article>
+          <article class="contact-card"><span class="contact-icon">☎️</span><h2>تلفن</h2><p><a href="tel:07154234565">071-54234565</a></p><small>برای تماس مستقیم با رستوران</small></article>
+          <article class="contact-card"><span class="contact-icon">✉️</span><h2>ایمیل</h2><p><a href="mailto:info@restooran-maryam.ir">info@restooran-maryam.ir</a></p><small>ایمیل درج‌شده در سایت فعلی؛ پیش از انتشار آن را بررسی کنید.</small></article>
+        </div>
+
+        <div class="form-card contact-form-card">
+          <div class="section-intro">
+            <h2>ارسال پیام</h2>
+            <p>فرم زیر برای نمایش ظاهری آماده شده است؛ برای دریافت واقعی پیام‌ها باید به ایمیل یا سرور متصل شود.</p>
+          </div>
+          <form class="page-form" onsubmit="event.preventDefault(); alert('این فرم نمایشی است و هنوز پیام را ارسال نمی‌کند.');">
+            <div class="field">
+              <label for="contact-name">نام شما</label>
+              <input id="contact-name" name="contact-name" type="text" placeholder="نام و نام خانوادگی" required>
+            </div>
+            <div class="field">
+              <label for="contact-email">ایمیل یا شماره تماس</label>
+              <input id="contact-email" name="contact-email" type="text" placeholder="راه ارتباطی شما" required>
+            </div>
+            <div class="field field--wide">
+              <label for="contact-subject">موضوع پیام</label>
+              <select id="contact-subject" name="contact-subject" required>
+                <option value="">موضوع را انتخاب کنید</option>
+                <option>پرسش درباره منو</option>
+                <option>سفارش غذا</option>
+                <option>رزرو میز</option>
+                <option>پیشنهاد یا انتقاد</option>
+                <option>سایر موارد</option>
+              </select>
+            </div>
+            <div class="field field--wide">
+              <label for="contact-message">متن پیام</label>
+              <textarea id="contact-message" name="contact-message" rows="5" placeholder="پیام خود را بنویسید..." required></textarea>
+            </div>
+            <button class="btn btn--primary page-submit" type="submit">ثبت آزمایشی پیام</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container"><strong>رستوران مریم</strong> — طعم اصیل، در فضایی دلنشین <span> | </span><a href="index.html">بازگشت به صفحه اصلی</a></div>
+  </footer>
+</body>
+</html>
