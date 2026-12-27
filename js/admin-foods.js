@@ -1,4 +1,15 @@
-
+(async function checkAdmin() {
+    try {
+        const res = await fetch('/api/auth/me');
+        if (!res.ok) { window.location.href = 'admin-login.html'; return; }
+        const data = await res.json();
+        if (!data.loggedIn || data.user.role !== 'admin') {
+            window.location.href = 'admin-login.html';
+        }
+    } catch (e) {
+        window.location.href = 'admin-login.html';
+    }
+})();
 document.addEventListener("DOMContentLoaded", function () {
 
     const form = document.getElementById("food-form");
