@@ -800,3 +800,39 @@ button { font-family: inherit; cursor: pointer; border: none; }
 .delete-btn:hover {
   transform: translateY(-2px);
 }
+/* ===== تکمیل مفاهیم CSS (پوشش اسلایدهای کلاس) ===== */
+
+/* حالت‌های مختلف لینک */
+a:link {
+    color: var(--text);
+}
+
+a:visited {
+    color: var(--secondary);
+}
+
+a:hover {
+    color: var(--primary);
+}
+
+/* تورفتگی متن */
+p {
+    text-indent: 1.5em;
+}
+
+/* پس‌زمینه کامل */
+.hero__bg {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* سبک لیست‌ها */
+ul, ol {
+    list-style: none;
+}
+
+/* اندازه‌های نسبی و مطلق */
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
