@@ -1,6 +1,12 @@
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
+function requireAdmin(req, res, next) {
+    if (!req.session.user || req.session.user.role !== 'admin') {
+        return res.status(403).json({ message: 'دسترسی غیرمجاز. فقط مدیر می‌تواند.' });
+    }
+    next();
+}
 
 // 1. دریافت لیست تمام غذاها
 router.get('/', async (req, res) => {
@@ -51,7 +57,7 @@ router.get('/:id', async (req, res) => {
 });
 
 // 3. ثبت غذای جدید
-router.post('/', async (req, res) => {
+router.post('/', requireAdmin, async (req, res) => {
     try {
         const {
             FoodName,
@@ -98,7 +104,7 @@ router.post('/', async (req, res) => {
 });
 
 // 4. ویرایش غذا
-router.put('/:id', async (req, res) => {
+    router.put('/:id', requireAdmin, async (req, res) => {
     try {
         const {
             FoodName,
@@ -149,7 +155,7 @@ router.put('/:id', async (req, res) => {
 });
 
 // 5. حذف غذا
-router.delete('/:id', async (req, res) => {
+    router.delete('/:id', requireAdmin, async (req, res) => {
     try {
         const result = await pool.query(
             `DELETE FROM foods
